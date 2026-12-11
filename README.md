@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/tPGiQPAfShg"><b>&#9654;&#65039; Watch the 2-minute tour</b></a> — install to ISP-caught-red-handed, every feature.
+  <a href="https://youtu.be/yucuHKbRgSA"><b>&#9654;&#65039; Watch the full tour</b></a> — Monitor 1.1 in 10 minutes: every page, the built-in tools, reports and Pro.
 </p>
 
 # NetworkTests
