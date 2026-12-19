@@ -18,16 +18,16 @@ Two tools, two kinds of problem:
 
 ---
 
-## NetworkTests Monitor — Download v1.1.1
+## NetworkTests Monitor — Download v1.1.2
 
 **Free with optional Pro · No account · Your monitoring history stays on your machine**
 
 | Platform | File | SHA-256 |
 |---|---|---|
-| macOS 12+ (Universal, signed & notarized) | [NetworkTests-Monitor-1.1.1.pkg](https://github.com/networktests/networktests/releases/download/v1.1.1/NetworkTests-Monitor-1.1.1.pkg) | `075325b4ba9a9c2eaac10a48f9ec99cdba245f9db9243a3c6eaebf218346cc7b` |
-| Windows 10/11 x64 (signed MSI) | [NetworkTests-Monitor-setup-1.1.1.msi](https://github.com/networktests/networktests/releases/download/v1.1.1/NetworkTests-Monitor-setup-1.1.1.msi) | `563e4893926e9fc6434584f5e05f824217c29d3820545e4b9340bc3c1380b43e` |
-| Linux x86_64 | [networktests-monitor-1.1.1-linux-amd64.tar.gz](https://github.com/networktests/networktests/releases/download/v1.1.1/networktests-monitor-1.1.1-linux-amd64.tar.gz) | `42ecb4c7f9765fca1cf144045a8b4a9e53f13f5bd2f017b06799bbd7c148ae45` |
-| Linux arm64 | [networktests-monitor-1.1.1-linux-arm64.tar.gz](https://github.com/networktests/networktests/releases/download/v1.1.1/networktests-monitor-1.1.1-linux-arm64.tar.gz) | `87ff72f4032f59a6c341168c463121c89534a6945d6ff6ac44acc8085160ffd9` |
+| macOS 12+ (Universal, signed & notarized) | [NetworkTests-Monitor-1.1.2.pkg](https://github.com/networktests/networktests/releases/download/v1.1.2/NetworkTests-Monitor-1.1.2.pkg) | `45774b46846f4b5ab29c319453c6f32d7691ce4058f5c689ba98ac1876ab50f0` |
+| Windows 10/11 x64 (signed MSI) | [NetworkTests-Monitor-setup-1.1.2.msi](https://github.com/networktests/networktests/releases/download/v1.1.2/NetworkTests-Monitor-setup-1.1.2.msi) | `908b8378fc38b352533916d7bf87230da49331b6d2b85a3c2844ac226633b5c9` |
+| Linux x86_64 | [networktests-monitor-1.1.2-linux-amd64.tar.gz](https://github.com/networktests/networktests/releases/download/v1.1.2/networktests-monitor-1.1.2-linux-amd64.tar.gz) | `9c4ba6f6002e0384bb3a88b5a5ec706d5dbd27d33dcc0fc441dd7312cff804b3` |
+| Linux arm64 | [networktests-monitor-1.1.2-linux-arm64.tar.gz](https://github.com/networktests/networktests/releases/download/v1.1.2/networktests-monitor-1.1.2-linux-arm64.tar.gz) | `15c2fc4ab8ff6464f9fef77b6a9da7fba241f0f6cb6191015cc481fa74f5dd2b` |
 
 Linux one-liner (installs dependencies, the app, and a menu entry):
 
